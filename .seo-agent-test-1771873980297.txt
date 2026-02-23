@@ -1,0 +1,6 @@
+SEO Agent Test Commit
+
+This is a test commit to verify repository connection.
+Timestamp: 2026-02-23T19:13:00.297Z
+
+This file can be safely deleted.
