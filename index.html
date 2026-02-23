@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elite Cricket Academy</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f6f8;
+    line-height:1.6;
+}
+
+h1,h2,h3{
+    color:#0b3d91;
+}
+
+.page{
+    display:none;
+    padding:40px;
+}
+
+.active{
+    display:block;
+}
+
+/* NAVBAR */
+nav{
+    background:#0b3d91;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav h2{
+    color:white;
+    margin:0;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+nav ul li{
+    color:white;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+nav ul li:hover{
+    color:yellow;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:90px 20px;
+    background:url("https://images.unsplash.com/photo-1593341646782-e0b495cff86d") center/cover;
+    color:white;
+}
+
+.hero h1{
+    font-size:48px;
+    color:white;
+}
+
+.btn{
+    background:yellow;
+    padding:12px 20px;
+    border:none;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* CARDS */
+.cards{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    flex:1;
+    min-width:250px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* TEXT SECTIONS */
+.content-section{
+    margin-top:40px;
+}
+
+/* CONTACT */
+form{
+    max-width:500px;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+input,textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#0b3d91;
+    color:white;
+    margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<h2>Elite Cricket Academy</h2>
+<ul>
+<li onclick="showPage('home')">Home</li>
+<li onclick="showPage('about')">About</li>
+<li onclick="showPage('contact')">Contact</li>
+</ul>
+</nav>
+
+<!-- ================= HOME PAGE ================= -->
+<section id="home" class="page active">
+
+<div class="hero">
+<h1>Train Like a Champion</h1>
+<p>Professional Coaching | Match Experience | Modern Facilities</p>
+<button class="btn" onclick="showPage('contact')">Join Academy</button>
+</div>
+
+<div class="content-section">
+<h2>Welcome to Elite Cricket Academy</h2>
+<p>
+Elite Cricket Academy is dedicated to nurturing young cricketing talent
+and transforming passionate players into professional athletes.
+Our academy focuses on building strong fundamentals, improving match
+awareness, and developing confidence both on and off the field.
+</p>
+
+<p>
+Whether you are a beginner learning the basics of cricket or an advanced
+player preparing for district, state, or national-level competitions,
+our structured coaching programs ensure continuous growth.
+We believe cricket is not just a sport but a discipline that builds
+leadership, teamwork, mental strength, and determination.
+</p>
+</div>
+
+<div class="cards">
+<div class="card">
+<h3>Batting Excellence Program</h3>
+<p>
+Specialized sessions covering shot selection, footwork,
+power hitting, strike rotation, and match temperament.
+Players receive video analysis and personalized improvement plans.
+</p>
+</div>
+
+<div class="card">
+<h3>Fast Bowling Development</h3>
+<p>
+Improve bowling speed, accuracy, stamina, and injury prevention
+through scientifically designed training routines supervised
+by experienced coaches.
+</p>
+</div>
+
+<div class="card">
+<h3>Strength & Fitness Training</h3>
+<p>
+Modern fitness programs including endurance training,
+agility drills, strength conditioning, and flexibility
+sessions specially designed for cricketers.
+</p>
+</div>
+</div>
+
+<div class="content-section">
+<h2>Our Training Facilities</h2>
+<p>
+✔ International standard practice nets  
+✔ Turf and cement wickets  
+✔ Bowling machine practice  
+✔ Fitness & conditioning zone  
+✔ Match simulation sessions  
+✔ Professional coaching staff  
+✔ Weekend tournaments and exposure matches
+</p>
+
+<p>
+Our goal is to provide an environment where players experience
+real match pressure and continuously improve performance through
+guided practice and competition.
+</p>
+</div>
+
+</section>
+
+<!-- ================= ABOUT PAGE ================= -->
+<section id="about" class="page">
+
+<h1 style="text-align:center;">About Elite Cricket Academy</h1>
+
+<div class="content-section">
+<h2>Our Mission</h2>
+<p>
+Our mission is to create disciplined, skilled, and confident cricketers
+by combining technical coaching with physical fitness and mental strength.
+We aim to provide equal opportunities for aspiring players to showcase
+their talent and achieve excellence in competitive cricket.
+</p>
+</div>
+
+<div class="content-section">
+<h2>Our Vision</h2>
+<p>
+Elite Cricket Academy envisions becoming one of the leading cricket
+training institutions by producing players capable of competing
+at national and international levels. We strive to build future
+leaders of the game who represent sportsmanship and professionalism.
+</p>
+</div>
+
+<div class="content-section">
+<h2>Coaching Philosophy</h2>
+<p>
+Our coaching philosophy focuses on long-term player development.
+Instead of short-term results, we emphasize correct techniques,
+decision-making ability, fitness awareness, and mental toughness.
+Every player receives personal attention based on skill level,
+age group, and performance goals.
+</p>
+
+<p>
+We integrate modern coaching technology such as performance tracking,
+video feedback, and match analytics to ensure measurable progress.
+</p>
+</div>
+
+<div class="content-section">
+<h2>Why Choose Our Academy?</h2>
+<p>
+✔ Certified and experienced coaches  
+✔ Structured beginner to advanced programs  
+✔ Regular practice matches  
+✔ Player performance monitoring  
+✔ Tournament exposure  
+✔ Friendly and motivating environment  
+✔ Career guidance in professional cricket
+</p>
+</div>
+
+</section>
+
+<!-- ================= CONTACT PAGE ================= -->
+<section id="contact" class="page">
+<h1 style="text-align:center;">Contact Us</h1>
+
+<form onsubmit="submitForm(event)">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Email" required>
+<textarea placeholder="Your Message"></textarea>
+<button class="btn">Submit</button>
+</form>
+
+<p id="msg" style="text-align:center;color:green;"></p>
+</section>
+
+<footer>
+© 2026 Elite Cricket Academy | All Rights Reserved
+</footer>
+
+<script>
+function showPage(pageId){
+    let pages=document.querySelectorAll(".page");
+    pages.forEach(p=>p.classList.remove("active"));
+    document.getElementById(pageId).classList.add("active");
+}
+
+function submitForm(e){
+    e.preventDefault();
+    document.getElementById("msg").innerText =
+    "✅ Message Sent Successfully!";
+}
+</script>
+
+</body>
+</html>
